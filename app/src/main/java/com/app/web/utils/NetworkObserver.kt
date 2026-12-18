@@ -1,4 +1,4 @@
-package {{PACKAGE_NAME}}.utils
+package com.app.web.utils
 
 import android.content.Context
 import android.net.ConnectivityManager

@@ -2,9 +2,9 @@
 -renamesourcefileattribute SourceFile
 
 # App entry point, updater, and utils
--keep class {{PACKAGE_NAME}}.MainActivity { *; }
--keep class {{PACKAGE_NAME}}.updater.** { *; }
--keep class {{PACKAGE_NAME}}.utils.** { *; }
+-keep class com.app.web.MainActivity { *; }
+-keep class com.app.web.updater.** { *; }
+-keep class com.app.web.utils.** { *; }
 
 # OkHttp & Okio
 -dontwarn okhttp3.**

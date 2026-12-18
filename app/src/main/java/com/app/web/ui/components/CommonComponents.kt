@@ -1,4 +1,4 @@
-package {{PACKAGE_NAME}}.ui.components
+package com.app.web.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.expandVertically
